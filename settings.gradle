@@ -1,6 +1,6 @@
 pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
 dependencyResolutionManagement { repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS); repositories { google(); mavenCentral() } }
-rootProject.name = 'RK SMP Module 4'
+rootProject.name = 'RK SMP'
 include ':task01'
 include ':task02'
 include ':task03'
@@ -30,3 +30,8 @@ project(':task11').projectDir = file('module4_task11')
 project(':task12').projectDir = file('module4_task12')
 project(':task13').projectDir = file('module4_task13')
 project(':task14').projectDir = file('module4_task14')
+
+include ':module5_task01'
+include ':module5_task02'
+include ':module5_task03'
+include ':module5_task04'
