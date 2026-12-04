@@ -1,0 +1,12 @@
+plugins { id 'com.android.application'; id 'org.jetbrains.kotlin.android'; id 'org.jetbrains.kotlin.plugin.compose' }
+android {
+    namespace 'ru.mirea.module6.task02'
+    defaultConfig { applicationId 'ru.mirea.module6.task02' }
+    sourceSets { main.java.srcDir rootProject.file('module6_common/nobel-client') }
+}
+dependencies {
+    implementation 'io.ktor:ktor-client-core:3.0.3'
+    implementation 'io.ktor:ktor-client-okhttp:3.0.3'
+    implementation 'org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3'
+    implementation 'io.coil-kt:coil-compose:2.7.0'
+}

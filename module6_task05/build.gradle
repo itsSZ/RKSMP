@@ -1,0 +1,29 @@
+plugins {
+    id 'org.jetbrains.kotlin.jvm'
+    id 'org.jetbrains.kotlin.plugin.serialization'
+    id 'application'
+}
+kotlin {
+    jvmToolchain(17)
+    sourceSets { main.kotlin.srcDir rootProject.file('module6_common/server') }
+}
+application { mainClass = 'ru.mirea.module6.task05.ApplicationKt' }
+dependencies {
+    implementation 'io.ktor:ktor-server-core-jvm:3.0.3'
+    implementation 'io.ktor:ktor-server-netty-jvm:3.0.3'
+    implementation 'io.ktor:ktor-server-content-negotiation-jvm:3.0.3'
+    implementation 'io.ktor:ktor-serialization-kotlinx-json-jvm:3.0.3'
+    implementation 'io.ktor:ktor-server-auth-jvm:3.0.3'
+    implementation 'io.ktor:ktor-server-auth-jwt-jvm:3.0.3'
+    implementation 'io.ktor:ktor-server-call-logging-jvm:3.0.3'
+    implementation 'io.ktor:ktor-server-status-pages-jvm:3.0.3'
+    implementation 'io.ktor:ktor-server-swagger-jvm:3.0.3'
+    implementation 'io.ktor:ktor-client-core-jvm:3.0.3'
+    implementation 'io.ktor:ktor-client-cio-jvm:3.0.3'
+    implementation 'ch.qos.logback:logback-classic:1.5.16'
+    implementation 'org.jetbrains.exposed:exposed-core:0.57.0'
+    implementation 'org.jetbrains.exposed:exposed-jdbc:0.57.0'
+    implementation 'org.jetbrains.exposed:exposed-java-time:0.57.0'
+    implementation 'com.zaxxer:HikariCP:5.1.0'
+    implementation 'org.postgresql:postgresql:42.7.5'
+}

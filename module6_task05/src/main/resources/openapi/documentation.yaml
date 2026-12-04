@@ -1,0 +1,152 @@
+openapi: 3.0.3
+info:
+  title: Nobel Prize API
+  version: 1.0.0
+paths:
+  /login:
+    post:
+      summary: Получить JWT
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [username, password]
+              properties:
+                username: {type: string}
+                password: {type: string, format: password}
+      responses:
+        '200':
+          description: Токен
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  token: {type: string}
+                  expiresIn: {type: integer}
+        '401': {description: Неверные данные}
+  /prizes:
+    get:
+      summary: Список премий
+      parameters:
+        - {name: year, in: query, schema: {type: string}}
+        - {name: category, in: query, schema: {type: string}}
+      responses:
+        '200':
+          description: Премии
+          content:
+            application/json:
+              schema:
+                type: array
+                items: {$ref: '#/components/schemas/Prize'}
+  /prizes/{year}/{category}:
+    parameters:
+      - {name: year, in: path, required: true, schema: {type: string}}
+      - {name: category, in: path, required: true, schema: {type: string}}
+    get:
+      summary: Подробная премия
+      security: [{bearerAuth: []}]
+      responses:
+        '200':
+          description: Премия
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Prize'}
+        '401': {description: Не авторизован}
+        '404': {description: Не найдена}
+  /prizes/{year}/{category}/laureates:
+    parameters:
+      - {name: year, in: path, required: true, schema: {type: string}}
+      - {name: category, in: path, required: true, schema: {type: string}}
+    get:
+      summary: Лауреаты
+      security: [{bearerAuth: []}]
+      responses:
+        '200':
+          description: Лауреаты
+          content:
+            application/json:
+              schema:
+                type: array
+                items: {$ref: '#/components/schemas/Laureate'}
+        '401': {description: Не авторизован}
+        '404': {description: Не найдена}
+  /users/me:
+    get:
+      summary: Профиль
+      security: [{bearerAuth: []}]
+      responses:
+        '200':
+          description: Профиль
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  id: {type: integer}
+                  username: {type: string}
+                  role: {type: string}
+        '401': {description: Не авторизован}
+  /users/me/prizes:
+    get:
+      summary: Избранное
+      security: [{bearerAuth: []}]
+      responses:
+        '200':
+          description: Избранные премии
+          content:
+            application/json:
+              schema:
+                type: array
+                items: {$ref: '#/components/schemas/Prize'}
+        '401': {description: Не авторизован}
+  /users/me/prizes/{prizeId}:
+    parameters:
+      - {name: prizeId, in: path, required: true, schema: {type: string}}
+    post:
+      summary: Добавить в избранное
+      security: [{bearerAuth: []}]
+      responses:
+        '204': {description: Добавлено}
+        '401': {description: Не авторизован}
+        '404': {description: Не найдена}
+    delete:
+      summary: Удалить из избранного
+      security: [{bearerAuth: []}]
+      responses:
+        '204': {description: Удалено}
+        '401': {description: Не авторизован}
+  /prizes/refresh:
+    post:
+      summary: Обновить кэш (администратор)
+      security: [{bearerAuth: []}]
+      responses:
+        '200': {description: Обновлено}
+        '401': {description: Не авторизован}
+        '403': {description: Нет прав}
+components:
+  securitySchemes:
+    bearerAuth: {type: http, scheme: bearer, bearerFormat: JWT}
+  schemas:
+    Laureate:
+      type: object
+      properties:
+        id: {type: string}
+        name: {type: string}
+        portion: {type: string}
+        motivation: {type: string}
+        country: {type: string}
+        portrait: {type: string}
+    Prize:
+      type: object
+      properties:
+        id: {type: string}
+        year: {type: string}
+        category: {type: string}
+        categoryName: {type: string}
+        detailLink: {type: string}
+        laureates:
+          type: array
+          items: {$ref: '#/components/schemas/Laureate'}

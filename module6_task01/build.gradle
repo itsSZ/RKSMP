@@ -1,0 +1,10 @@
+plugins { id 'com.android.application'; id 'org.jetbrains.kotlin.android'; id 'org.jetbrains.kotlin.plugin.compose' }
+android {
+    namespace 'ru.mirea.module6.task01'
+    defaultConfig { applicationId 'ru.mirea.module6.task01' }
+}
+dependencies {
+    implementation 'com.squareup.retrofit2:retrofit:2.11.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.11.0'
+    implementation 'io.coil-kt:coil-compose:2.7.0'
+}
