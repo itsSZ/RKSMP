@@ -1,0 +1,2 @@
+plugins { id 'com.android.application'; id 'org.jetbrains.kotlin.android'; id 'org.jetbrains.kotlin.plugin.compose' }
+dependencies { implementation 'androidx.work:work-runtime-ktx:2.10.2' }

@@ -1,0 +1,32 @@
+pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+dependencyResolutionManagement { repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS); repositories { google(); mavenCentral() } }
+rootProject.name = 'RK SMP Module 4'
+include ':task01'
+include ':task02'
+include ':task03'
+include ':task04'
+include ':task05'
+include ':task06'
+include ':task07'
+include ':task08'
+include ':task09'
+include ':task10'
+include ':task11'
+include ':task12'
+include ':task13'
+include ':task14'
+
+project(':task01').projectDir = file('module4_task01')
+project(':task02').projectDir = file('module4_task02')
+project(':task03').projectDir = file('module4_task03')
+project(':task04').projectDir = file('module4_task04')
+project(':task05').projectDir = file('module4_task05')
+project(':task06').projectDir = file('module4_task06')
+project(':task07').projectDir = file('module4_task07')
+project(':task08').projectDir = file('module4_task08')
+project(':task09').projectDir = file('module4_task09')
+project(':task10').projectDir = file('module4_task10')
+project(':task11').projectDir = file('module4_task11')
+project(':task12').projectDir = file('module4_task12')
+project(':task13').projectDir = file('module4_task13')
+project(':task14').projectDir = file('module4_task14')

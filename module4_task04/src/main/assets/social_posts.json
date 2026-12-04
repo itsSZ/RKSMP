@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "userId": 1,
+    "title": "Красивый закат сегодня",
+    "body": "Делюсь новостями: красивый закат сегодня.",
+    "avatarUrl": "https://i.pravatar.cc/150?img=1"
+  },
+  {
+    "id": 2,
+    "userId": 2,
+    "title": "Новый кофе-мастер-класс",
+    "body": "Делюсь новостями: новый кофе-мастер-класс.",
+    "avatarUrl": "https://i.pravatar.cc/150?img=2"
+  },
+  {
+    "id": 3,
+    "userId": 3,
+    "title": "Прогулка в парке",
+    "body": "Делюсь новостями: прогулка в парке.",
+    "avatarUrl": "https://i.pravatar.cc/150?img=3"
+  },
+  {
+    "id": 4,
+    "userId": 4,
+    "title": "Книжный клуб",
+    "body": "Делюсь новостями: книжный клуб.",
+    "avatarUrl": "https://i.pravatar.cc/150?img=4"
+  },
+  {
+    "id": 5,
+    "userId": 5,
+    "title": "Велосипедная поездка",
+    "body": "Делюсь новостями: велосипедная поездка.",
+    "avatarUrl": "https://i.pravatar.cc/150?img=5"
+  },
+  {
+    "id": 6,
+    "userId": 6,
+    "title": "Музыка на вечер",
+    "body": "Делюсь новостями: музыка на вечер.",
+    "avatarUrl": "https://i.pravatar.cc/150?img=6"
+  },
+  {
+    "id": 7,
+    "userId": 7,
+    "title": "Городские фотографии",
+    "body": "Делюсь новостями: городские фотографии.",
+    "avatarUrl": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 8,
+    "userId": 8,
+    "title": "Рецепт завтрака",
+    "body": "Делюсь новостями: рецепт завтрака.",
+    "avatarUrl": "https://i.pravatar.cc/150?img=8"
+  },
+  {
+    "id": 9,
+    "userId": 9,
+    "title": "Новая выставка",
+    "body": "Делюсь новостями: новая выставка.",
+    "avatarUrl": "https://i.pravatar.cc/150?img=9"
+  },
+  {
+    "id": 10,
+    "userId": 10,
+    "title": "Планы на выходные",
+    "body": "Делюсь новостями: планы на выходные.",
+    "avatarUrl": "https://i.pravatar.cc/150?img=10"
+  }
+]

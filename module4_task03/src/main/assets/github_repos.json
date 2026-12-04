@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1,
+    "full_name": "JetBrains/kotlin",
+    "description": "Учебная карточка проекта kotlin",
+    "stargazers_count": 137,
+    "language": "Kotlin"
+  },
+  {
+    "id": 2,
+    "full_name": "JetBrains/compose-multiplatform",
+    "description": "Учебная карточка проекта compose-multiplatform",
+    "stargazers_count": 274,
+    "language": "Kotlin"
+  },
+  {
+    "id": 3,
+    "full_name": "JetBrains/ktor",
+    "description": "Учебная карточка проекта ktor",
+    "stargazers_count": 411,
+    "language": "Kotlin"
+  },
+  {
+    "id": 4,
+    "full_name": "JetBrains/kotlinx.coroutines",
+    "description": "Учебная карточка проекта kotlinx.coroutines",
+    "stargazers_count": 548,
+    "language": "Java"
+  },
+  {
+    "id": 5,
+    "full_name": "JetBrains/kotlinx.serialization",
+    "description": "Учебная карточка проекта kotlinx.serialization",
+    "stargazers_count": 685,
+    "language": "Kotlin"
+  },
+  {
+    "id": 6,
+    "full_name": "JetBrains/intellij-community",
+    "description": "Учебная карточка проекта intellij-community",
+    "stargazers_count": 822,
+    "language": "Kotlin"
+  },
+  {
+    "id": 7,
+    "full_name": "JetBrains/kotlin-wrappers",
+    "description": "Учебная карточка проекта kotlin-wrappers",
+    "stargazers_count": 959,
+    "language": "Kotlin"
+  },
+  {
+    "id": 8,
+    "full_name": "JetBrains/kotlin-native",
+    "description": "Учебная карточка проекта kotlin-native",
+    "stargazers_count": 1096,
+    "language": "Java"
+  },
+  {
+    "id": 9,
+    "full_name": "JetBrains/kotlin-examples",
+    "description": "Учебная карточка проекта kotlin-examples",
+    "stargazers_count": 1233,
+    "language": "Kotlin"
+  },
+  {
+    "id": 10,
+    "full_name": "JetBrains/skiko",
+    "description": "Учебная карточка проекта skiko",
+    "stargazers_count": 1370,
+    "language": "Kotlin"
+  },
+  {
+    "id": 11,
+    "full_name": "android/nowinandroid",
+    "description": "Учебная карточка проекта nowinandroid",
+    "stargazers_count": 1507,
+    "language": "Kotlin"
+  },
+  {
+    "id": 12,
+    "full_name": "android/architecture-samples",
+    "description": "Учебная карточка проекта architecture-samples",
+    "stargazers_count": 1644,
+    "language": "Java"
+  },
+  {
+    "id": 13,
+    "full_name": "android/compose-samples",
+    "description": "Учебная карточка проекта compose-samples",
+    "stargazers_count": 1781,
+    "language": "Kotlin"
+  },
+  {
+    "id": 14,
+    "full_name": "android/sunflower",
+    "description": "Учебная карточка проекта sunflower",
+    "stargazers_count": 1918,
+    "language": "Kotlin"
+  },
+  {
+    "id": 15,
+    "full_name": "android/architecture-components-samples",
+    "description": "Учебная карточка проекта architecture-components-samples",
+    "stargazers_count": 2055,
+    "language": "Kotlin"
+  },
+  {
+    "id": 16,
+    "full_name": "android/user-interface-samples",
+    "description": "Учебная карточка проекта user-interface-samples",
+    "stargazers_count": 2192,
+    "language": "Java"
+  },
+  {
+    "id": 17,
+    "full_name": "android/camera-samples",
+    "description": "Учебная карточка проекта camera-samples",
+    "stargazers_count": 2329,
+    "language": "Kotlin"
+  },
+  {
+    "id": 18,
+    "full_name": "android/location-samples",
+    "description": "Учебная карточка проекта location-samples",
+    "stargazers_count": 2466,
+    "language": "Kotlin"
+  },
+  {
+    "id": 19,
+    "full_name": "android/storage-samples",
+    "description": "Учебная карточка проекта storage-samples",
+    "stargazers_count": 2603,
+    "language": "Kotlin"
+  },
+  {
+    "id": 20,
+    "full_name": "android/security-samples",
+    "description": "Учебная карточка проекта security-samples",
+    "stargazers_count": 2740,
+    "language": "Java"
+  },
+  {
+    "id": 21,
+    "full_name": "square/retrofit",
+    "description": "Учебная карточка проекта retrofit",
+    "stargazers_count": 2877,
+    "language": "Kotlin"
+  },
+  {
+    "id": 22,
+    "full_name": "square/okhttp",
+    "description": "Учебная карточка проекта okhttp",
+    "stargazers_count": 3014,
+    "language": "Kotlin"
+  },
+  {
+    "id": 23,
+    "full_name": "square/moshi",
+    "description": "Учебная карточка проекта moshi",
+    "stargazers_count": 3151,
+    "language": "Kotlin"
+  },
+  {
+    "id": 24,
+    "full_name": "square/picasso",
+    "description": "Учебная карточка проекта picasso",
+    "stargazers_count": 3288,
+    "language": "Java"
+  },
+  {
+    "id": 25,
+    "full_name": "square/leakcanary",
+    "description": "Учебная карточка проекта leakcanary",
+    "stargazers_count": 3425,
+    "language": "Kotlin"
+  },
+  {
+    "id": 26,
+    "full_name": "square/okio",
+    "description": "Учебная карточка проекта okio",
+    "stargazers_count": 3562,
+    "language": "Kotlin"
+  },
+  {
+    "id": 27,
+    "full_name": "square/workflow-kotlin",
+    "description": "Учебная карточка проекта workflow-kotlin",
+    "stargazers_count": 3699,
+    "language": "Kotlin"
+  },
+  {
+    "id": 28,
+    "full_name": "square/kotlinpoet",
+    "description": "Учебная карточка проекта kotlinpoet",
+    "stargazers_count": 3836,
+    "language": "Java"
+  },
+  {
+    "id": 29,
+    "full_name": "square/sqldelight",
+    "description": "Учебная карточка проекта sqldelight",
+    "stargazers_count": 3973,
+    "language": "Kotlin"
+  },
+  {
+    "id": 30,
+    "full_name": "square/tape",
+    "description": "Учебная карточка проекта tape",
+    "stargazers_count": 4110,
+    "language": "Kotlin"
+  },
+  {
+    "id": 31,
+    "full_name": "google/gson",
+    "description": "Учебная карточка проекта gson",
+    "stargazers_count": 4247,
+    "language": "Kotlin"
+  },
+  {
+    "id": 32,
+    "full_name": "google/guava",
+    "description": "Учебная карточка проекта guava",
+    "stargazers_count": 4384,
+    "language": "Java"
+  },
+  {
+    "id": 33,
+    "full_name": "google/material-design-icons",
+    "description": "Учебная карточка проекта material-design-icons",
+    "stargazers_count": 4521,
+    "language": "Kotlin"
+  },
+  {
+    "id": 34,
+    "full_name": "google/accompanist",
+    "description": "Учебная карточка проекта accompanist",
+    "stargazers_count": 4658,
+    "language": "Kotlin"
+  },
+  {
+    "id": 35,
+    "full_name": "google/dagger",
+    "description": "Учебная карточка проекта dagger",
+    "stargazers_count": 4795,
+    "language": "Kotlin"
+  },
+  {
+    "id": 36,
+    "full_name": "google/protobuf",
+    "description": "Учебная карточка проекта protobuf",
+    "stargazers_count": 4932,
+    "language": "Java"
+  },
+  {
+    "id": 37,
+    "full_name": "google/glide",
+    "description": "Учебная карточка проекта glide",
+    "stargazers_count": 5069,
+    "language": "Kotlin"
+  },
+  {
+    "id": 38,
+    "full_name": "google/flexbox-layout",
+    "description": "Учебная карточка проекта flexbox-layout",
+    "stargazers_count": 5206,
+    "language": "Kotlin"
+  },
+  {
+    "id": 39,
+    "full_name": "google/exoplayer",
+    "description": "Учебная карточка проекта exoplayer",
+    "stargazers_count": 5343,
+    "language": "Kotlin"
+  },
+  {
+    "id": 40,
+    "full_name": "google/android-test",
+    "description": "Учебная карточка проекта android-test",
+    "stargazers_count": 5480,
+    "language": "Java"
+  },
+  {
+    "id": 41,
+    "full_name": "sample-labs/weather",
+    "description": "Учебная карточка проекта weather",
+    "stargazers_count": 5617,
+    "language": "Kotlin"
+  },
+  {
+    "id": 42,
+    "full_name": "sample-labs/compass",
+    "description": "Учебная карточка проекта compass",
+    "stargazers_count": 5754,
+    "language": "Kotlin"
+  },
+  {
+    "id": 43,
+    "full_name": "sample-labs/timer",
+    "description": "Учебная карточка проекта timer",
+    "stargazers_count": 5891,
+    "language": "Kotlin"
+  },
+  {
+    "id": 44,
+    "full_name": "sample-labs/notes",
+    "description": "Учебная карточка проекта notes",
+    "stargazers_count": 6028,
+    "language": "Java"
+  },
+  {
+    "id": 45,
+    "full_name": "sample-labs/chat",
+    "description": "Учебная карточка проекта chat",
+    "stargazers_count": 6165,
+    "language": "Kotlin"
+  },
+  {
+    "id": 46,
+    "full_name": "sample-labs/calendar",
+    "description": "Учебная карточка проекта calendar",
+    "stargazers_count": 6302,
+    "language": "Kotlin"
+  },
+  {
+    "id": 47,
+    "full_name": "sample-labs/music",
+    "description": "Учебная карточка проекта music",
+    "stargazers_count": 6439,
+    "language": "Kotlin"
+  },
+  {
+    "id": 48,
+    "full_name": "sample-labs/photos",
+    "description": "Учебная карточка проекта photos",
+    "stargazers_count": 6576,
+    "language": "Java"
+  },
+  {
+    "id": 49,
+    "full_name": "sample-labs/tasks",
+    "description": "Учебная карточка проекта tasks",
+    "stargazers_count": 6713,
+    "language": "Kotlin"
+  },
+  {
+    "id": 50,
+    "full_name": "sample-labs/news",
+    "description": "Учебная карточка проекта news",
+    "stargazers_count": 6850,
+    "language": "Kotlin"
+  },
+  {
+    "id": 51,
+    "full_name": "sample-labs/fitness",
+    "description": "Учебная карточка проекта fitness",
+    "stargazers_count": 6987,
+    "language": "Kotlin"
+  },
+  {
+    "id": 52,
+    "full_name": "sample-labs/maps",
+    "description": "Учебная карточка проекта maps",
+    "stargazers_count": 7124,
+    "language": "Java"
+  },
+  {
+    "id": 53,
+    "full_name": "sample-labs/reader",
+    "description": "Учебная карточка проекта reader",
+    "stargazers_count": 7261,
+    "language": "Kotlin"
+  },
+  {
+    "id": 54,
+    "full_name": "sample-labs/calculator",
+    "description": "Учебная карточка проекта calculator",
+    "stargazers_count": 7398,
+    "language": "Kotlin"
+  },
+  {
+    "id": 55,
+    "full_name": "sample-labs/finance",
+    "description": "Учебная карточка проекта finance",
+    "stargazers_count": 7535,
+    "language": "Kotlin"
+  },
+  {
+    "id": 56,
+    "full_name": "sample-labs/travel",
+    "description": "Учебная карточка проекта travel",
+    "stargazers_count": 7672,
+    "language": "Java"
+  },
+  {
+    "id": 57,
+    "full_name": "sample-labs/recipes",
+    "description": "Учебная карточка проекта recipes",
+    "stargazers_count": 7809,
+    "language": "Kotlin"
+  },
+  {
+    "id": 58,
+    "full_name": "sample-labs/books",
+    "description": "Учебная карточка проекта books",
+    "stargazers_count": 7946,
+    "language": "Kotlin"
+  },
+  {
+    "id": 59,
+    "full_name": "sample-labs/gallery",
+    "description": "Учебная карточка проекта gallery",
+    "stargazers_count": 8083,
+    "language": "Kotlin"
+  },
+  {
+    "id": 60,
+    "full_name": "sample-labs/dashboard",
+    "description": "Учебная карточка проекта dashboard",
+    "stargazers_count": 8220,
+    "language": "Java"
+  }
+]
